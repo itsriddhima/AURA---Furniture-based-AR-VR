@@ -1,23 +1,41 @@
-# AURA 🏡
+# AURA
 
-**Discover furniture. Visualize your space. Design with confidence.**
+**A Furniture Discovery & Room Visualization Platform**
 
-AURA is a browser-based furniture discovery and room visualization platform that helps users explore furniture and imagine how it fits into their living spaces.
+AURA is a browser-based platform designed to make furniture discovery and room planning easier. It allows users to explore furniture options, visualize them in room environments, and experiment with different design possibilities before making decisions.
 
-## Features
+## Key Features
 
-- **Furniture Discovery:** Explore furniture options for your space.
-- **Room Visualization:** Visualize furniture in room environments.
-- **Interactive Experience:** Browse and experiment with different furniture arrangements.
-- **Responsive UI:** Designed for a smooth browsing experience across devices.
+- **Furniture Discovery:** Browse and explore furniture options for different spaces.
+- **Room Visualization:** Visualize furniture within room environments to understand its placement and appearance.
+- **Interactive Interface:** Experiment with furniture choices and room arrangements.
+- **Space Planning:** Make more informed decisions about furniture selection and placement.
+- **Responsive Design:** Access the platform through a clean and intuitive web interface.
 
 ## Tech Stack
 
-- **Frontend:** React.js, Vite, Tailwind CSS, JavaScript
-- **Backend:** Python, FastAPI
-- **Database:** SQLite, SQLAlchemy
+| Component | Technologies |
+|---|---|
+| Frontend | React.js, Vite, JavaScript |
+| Styling | Tailwind CSS |
+| Backend | Python, FastAPI |
+| Database | SQLite |
+| ORM | SQLAlchemy |
+
+## Project Structure
+
+- `frontend/` – User interface and frontend application.
+- `backend/` – API endpoints and backend functionality.
+- `database/` – Database models and data management.
 
 ## Getting Started
+
+### Prerequisites
+- Node.js and npm
+- Python 3.11+
+- Git
+
+### Installation
 
 ```bash
 # Clone the repository
@@ -26,17 +44,26 @@ git clone <repository-url>
 # Navigate to the project
 cd AURA
 
-# Install dependencies
+# Install frontend dependencies
 npm install
 
-# Start development server
+# Start the development server
 npm run dev
 ```
 
+Configure and start the FastAPI backend separately.
+
+## Development Goals
+
+- Improve furniture discovery and visualization workflows.
+- Enhance room customization and interactive functionality.
+- Develop a scalable backend and database architecture.
+- Improve the overall user experience.
+
 ## Project Status
 
-Under development.
+Currently under active development.
 
 ---
 
-**AURA** | Rethinking how you discover and visualize furniture.
+**AURA** | Discover. Visualize. Design.
