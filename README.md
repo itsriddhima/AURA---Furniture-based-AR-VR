@@ -1,16 +1,42 @@
-# React + Vite
+# AURA 🏡
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Discover furniture. Visualize your space. Design with confidence.**
 
-Currently, two official plugins are available:
+AURA is a browser-based furniture discovery and room visualization platform that helps users explore furniture and imagine how it fits into their living spaces.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- **Furniture Discovery:** Explore furniture options for your space.
+- **Room Visualization:** Visualize furniture in room environments.
+- **Interactive Experience:** Browse and experiment with different furniture arrangements.
+- **Responsive UI:** Designed for a smooth browsing experience across devices.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React.js, Vite, Tailwind CSS, JavaScript
+- **Backend:** Python, FastAPI
+- **Database:** SQLite, SQLAlchemy
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Getting Started
+
+```bash
+# Clone the repository
+git clone <repository-url>
+
+# Navigate to the project
+cd AURA
+
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+```
+
+## Project Status
+
+Under development.
+
+---
+
+**AURA** | Rethinking how you discover and visualize furniture.
